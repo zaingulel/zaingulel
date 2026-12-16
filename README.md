@@ -26,7 +26,7 @@ AI delivery and programme leader based in London. I run enterprise AI programmes
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/merzalimited/fabraik">Fabraik</a></strong> &nbsp;<code>Apache-2.0</code><br>
-      A governed AI software factory. Coding agents take work from sliced requirements through planning, TDD builds, cross-model code review and release, backed by automated checks and human gates. Four products and 1,600+ changes shipped.<br>
+      A governed AI software factory. Coding agents take work from sliced requirements through planning, TDD builds, cross-model code review and release, backed by automated checks and human gates. Four products shipped across 2,900+ verified pull requests and 10,000+ GitHub contributions in the past year.<br>
       <a href="https://fabraik-docs.pages.dev/">Live docs</a> &middot; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7520801645643911168/">Demo video</a>
     </td>
     <td width="50%" valign="top">

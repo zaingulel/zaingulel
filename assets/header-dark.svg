@@ -111,6 +111,6 @@
     </g>
 
     <!-- Bottom telemetry line -->
-    <text x="18" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#66758d">4 products shipped  ·  1,600+ verified changes  ·  Apache-2.0</text>
+    <text x="18" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#66758d">4 products shipped  ·  2,900+ verified PRs  ·  Apache-2.0</text>
   </g>
 </svg>
