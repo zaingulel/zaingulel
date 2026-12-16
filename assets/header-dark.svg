@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Zain Gulel, AI Delivery Leadership in London">
+  <defs>
+    <pattern id="dots-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#182030" />
+    </pattern>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="#0a0c12" stroke="#232c3c" />
+  <rect x="1" y="1" width="898" height="218" rx="13.5" fill="url(#dots-dark)" opacity="0.7" />
+
+  <!-- Top subtle amber accent rail -->
+  <rect x="28" y="0.5" width="96" height="2.5" rx="1.25" fill="#e8a849" />
+
+  <!-- Left column: Identity -->
+  <g transform="translate(28, 30)">
+    <!-- Z Monogram (matching zaingulel.com favicon) -->
+    <rect x="0" y="0" width="44" height="44" rx="10" fill="#141a26" stroke="#5b4320" stroke-width="1.2" />
+    <path d="M11 14h22L12.5 30h21" fill="none" stroke="#e8a849" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Eyebrow + Name -->
+    <text x="58" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#e8a849">AI DELIVERY LEADERSHIP · LONDON</text>
+    <text x="58" y="40" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.4" fill="#f0f3f8">Zain Gulel</text>
+
+    <!-- Crisp value line -->
+    <text x="0" y="76" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#92a0b6">Enterprise AI programmes &amp; governed multi-agent</text>
+    <text x="0" y="96" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#92a0b6">software factories. Building hands-on with coding agents.</text>
+
+    <!-- 3 clean metric pills -->
+    <g transform="translate(0, 118)">
+      <rect x="0" y="0" width="116" height="26" rx="6" fill="#10141d" stroke="#232c3c" />
+      <circle cx="13" cy="13" r="3" fill="#e8a849" />
+      <text x="23" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#f0f3f8">20+ yrs tech</text>
+
+      <rect x="124" y="0" width="146" height="26" rx="6" fill="#10141d" stroke="#232c3c" />
+      <circle cx="137" cy="13" r="3" fill="#67b8f5" />
+      <text x="147" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#f0f3f8">£1.2B Met Office</text>
+
+      <rect x="278" y="0" width="146" height="26" rx="6" fill="#10141d" stroke="#232c3c" />
+      <circle cx="291" cy="13" r="3" fill="#4cc9b0" />
+      <text x="301" y="17" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#f0f3f8">+90% throughput</text>
+    </g>
+
+    <!-- Subtle website footer -->
+    <text x="0" y="166" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#66758d">zaingulel.com  ·  github.com/merzalimited</text>
+  </g>
+
+  <!-- Right column: Governed Agent Factory schematic card -->
+  <g transform="translate(468, 24)">
+    <rect x="0" y="0" width="404" height="172" rx="10" fill="#10141d" stroke="#232c3c" />
+
+    <!-- Card header bar -->
+    <rect x="0" y="0" width="404" height="32" rx="10" fill="#161c28" />
+    <rect x="0" y="22" width="404" height="10" fill="#161c28" />
+    <line x1="0" y1="32" x2="404" y2="32" stroke="#232c3c" />
+    <circle cx="16" cy="16" r="3.5" fill="#e8a849" />
+    <circle cx="28" cy="16" r="3.5" fill="#67b8f5" />
+    <circle cx="40" cy="16" r="3.5" fill="#4cc9b0" />
+    <text x="56" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#92a0b6">fabraik · governed delivery loop</text>
+    <rect x="328" y="8" width="64" height="16" rx="8" fill="#102624" stroke="#215750" />
+    <text x="360" y="19.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#4cc9b0">ONLINE</text>
+
+    <!-- Pipeline Row 1: Spec -> Plan -> TDD Build -->
+    <g transform="translate(18, 48)">
+      <!-- connectors -->
+      <line x1="106" y1="21" x2="132" y2="21" stroke="#344158" stroke-width="1.5" />
+      <polygon points="130,17.5 136,21 130,24.5" fill="#344158" />
+      <line x1="238" y1="21" x2="264" y2="21" stroke="#344158" stroke-width="1.5" />
+      <polygon points="262,17.5 268,21 262,24.5" fill="#344158" />
+
+      <!-- Node 1: Spec -->
+      <rect x="0" y="0" width="106" height="42" rx="7" fill="#161c28" stroke="#5b4320" />
+      <text x="10" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#e8a849">01 SLICE</text>
+      <text x="10" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#f0f3f8">Requirements</text>
+
+      <!-- Node 2: Plan -->
+      <rect x="136" y="0" width="102" height="42" rx="7" fill="#161c28" stroke="#344158" />
+      <text x="146" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#67b8f5">02 PLAN</text>
+      <text x="146" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#f0f3f8">Architect</text>
+
+      <!-- Node 3: Build -->
+      <rect x="268" y="0" width="100" height="42" rx="7" fill="#161c28" stroke="#344158" />
+      <text x="278" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#67b8f5">03 BUILD</text>
+      <text x="278" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#f0f3f8">Red-Green TDD</text>
+    </g>
+
+    <!-- Down connector from 03 to Row 2 -->
+    <path d="M 336 90 L 336 100 L 70 100 L 70 106" fill="none" stroke="#344158" stroke-width="1.5" stroke-dasharray="3 3" />
+
+    <!-- Pipeline Row 2: Cross-Review -> Human Gate -> Shipped -->
+    <g transform="translate(18, 106)">
+      <line x1="126" y1="21" x2="150" y2="21" stroke="#344158" stroke-width="1.5" />
+      <polygon points="148,17.5 154,21 148,24.5" fill="#344158" />
+      <line x1="258" y1="21" x2="282" y2="21" stroke="#215750" stroke-width="1.5" />
+      <polygon points="280,17.5 286,21 280,24.5" fill="#4cc9b0" />
+
+      <!-- Node 4: Cross-review -->
+      <rect x="0" y="0" width="126" height="42" rx="7" fill="#132233" stroke="#264a6e" />
+      <text x="10" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#67b8f5">04 CROSS-REVIEW</text>
+      <text x="10" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#f0f3f8">Multi-Model</text>
+
+      <!-- Node 5: Gate -->
+      <rect x="154" y="0" width="104" height="42" rx="7" fill="#261f14" stroke="#5b4320" />
+      <text x="164" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#e8a849">05 GATE</text>
+      <text x="164" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#f0f3f8">Human Yes</text>
+
+      <!-- Node 6: Shipped -->
+      <rect x="286" y="0" width="82" height="42" rx="7" fill="#102624" stroke="#215750" />
+      <text x="296" y="16" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" fill="#4cc9b0">06 MERGE</text>
+      <text x="296" y="32" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#f0f3f8">Shipped</text>
+    </g>
+
+    <!-- Bottom telemetry line -->
+    <text x="18" y="163" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#66758d">4 products shipped  ·  1,600+ verified changes  ·  Apache-2.0</text>
+  </g>
+</svg>
